@@ -16,6 +16,11 @@
 	padding: 0 50px;
 }
 
+.hero-dates {
+	font-weight: 600;
+	letter-spacing: 1px;
+}
+
 .destinations-hero {
 	width: 100%;
 	margin-bottom: 100px;
@@ -173,6 +178,16 @@
 .tulum-header {
 	width: 100%;
 	padding: 2em;
+	display: flex;
+	justify-content: center;
+	justify-self: center;
+	flex-direction: column;
+	text-align: center;
+}
+
+.peru-header {
+	width: 100%;
+
 	display: flex;
 	justify-content: center;
 	justify-self: center;
@@ -364,6 +379,11 @@
 		padding: 0 20px;
 	}
 
+	.hero-dates {
+		font-weight: 600;
+		letter-spacing: 0.1px;
+	}
+
 	.tulum-included-content,
 	.tulum-pricing-content {
 		grid-template-columns: 1fr;
@@ -387,11 +407,13 @@
 	.tulum-header {
 		width: 100%;
 		padding: 0 0 20px;
+		text-align: center;
 	}
 
 	.guatemala-header {
 		width: 100%;
 		padding: 10em 2em 2em;
+		text-align: center;
 	}
 
 	.peru-header h3,

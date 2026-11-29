@@ -29,12 +29,7 @@ const Peru = () => {
 									delay={0.7}
 									className="primary sm"
 								>
-									<span
-										style={{
-											fontWeight: 600,
-											letterSpacing: 1,
-										}}
-									>
+									<span className="hero-dates">
 										June 26 - July 3, 2028. Sacred Valley, Peru.
 									</span>
 								</AnimatedCopy>

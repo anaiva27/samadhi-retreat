@@ -301,7 +301,7 @@ const Home = () => {
 								>
 									<Link
 										className="hero-btn-link"
-										to="/tulum"
+										to="/peru"
 									>
 										Peru
 									</Link>
@@ -337,7 +337,7 @@ const Home = () => {
 								>
 									<Link
 										className="hero-btn-link"
-										to="/tulum"
+										to="/peru"
 									>
 										Sacred Valley - Peru
 									</Link>

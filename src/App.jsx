@@ -18,6 +18,7 @@ import Welcome from "./pages/Welcome/Welcome";
 import Tulum from "./pages/Destinations/Tulum";
 import Gallery from "./pages/Gallery/Gallery";
 import Peru2026 from "./pages/Home/Peru-2026";
+import Peru from "./pages/Destinations/Peru";
 
 function ScrollToTop() {
 	const { pathname } = useLocation();
@@ -89,6 +90,10 @@ function App() {
 					<Route
 						path="/tulum"
 						element={<Tulum />}
+					/>
+					<Route
+						path="/peru"
+						element={<Peru />}
 					/>
 					<Route
 						path="/peru-2026"

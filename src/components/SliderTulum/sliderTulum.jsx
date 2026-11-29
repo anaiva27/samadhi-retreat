@@ -6,7 +6,35 @@ import "swiper/css/navigation";
 import "swiper/css/autoplay";
 import "swiper/css/effect-fade";
 
-export function SliderTulum() {
+const imagesTulum = [
+	{ id: 1, src: "/tulum/Sunrise-92.JPG", alt: "", position: "center" },
+	{ id: 2, src: "/tulum/IMG_9335.JPG", alt: "", position: "center" },
+	{ id: 3, src: "/tulum/hero-t1.JPG", alt: "", position: "center" },
+	{ id: 4, src: "/tulum/1K3A8082.JPG", alt: "", position: "center" },
+];
+
+const imagesPeru = [
+	{ id: 1, src: "/peru/IMG_3902.JPG", alt: "", position: "center" },
+	{ id: 2, src: "/peru/IMG_3823.JPG", alt: "", position: "center" },
+	{ id: 3, src: "/peru/IMG_3868.JPG", alt: "", position: "center" },
+	{ id: 4, src: "/peru/img12.jpeg", alt: "", position: "center" },
+];
+
+const imagesGuatemala = [
+	{ id: 1, src: "/tulum/Sunrise-92.JPG", alt: "", position: "center" },
+	{ id: 2, src: "/tulum/IMG_9335.JPG", alt: "", position: "center" },
+	{ id: 3, src: "/tulum/hero-t1.JPG", alt: "", position: "center" },
+	{ id: 4, src: "/tulum/1K3A8082.JPG", alt: "", position: "center" },
+];
+
+export function SliderTulum({ location }) {
+	const IMAGES_BY_LOCATION = {
+		Peru: imagesPeru,
+		Tulum: imagesTulum,
+		Guatemala: imagesGuatemala,
+	};
+	const images = IMAGES_BY_LOCATION[location] ?? imagesGuatemala;
+
 	return (
 		<Swiper
 			modules={[Autoplay, Navigation, EffectFade]}
@@ -27,41 +55,20 @@ export function SliderTulum() {
 			className="mySwiperTulum"
 			onPaginationUpdate={() => {}}
 		>
-			<SwiperSlide className="tulum-slider">
-				<div
-					className="tulum-slider-img-bg"
-					style={{
-						backgroundImage: "url(/tulum/Sunrise-92.JPG)",
-						backgroundPosition: "center",
-					}}
-				/>
-			</SwiperSlide>
-			<SwiperSlide className="tulum-slider">
-				<div
-					className="tulum-slider-img-bg"
-					style={{
-						backgroundImage: "url(/tulum/IMG_9335.JPG)",
-					}}
-				/>
-			</SwiperSlide>
-			<SwiperSlide className="styled">
-				<div
-					className="tulum-slider-img-bg"
-					style={{
-						backgroundImage: "url(/tulum/hero-t1.JPG)",
-						backgroundPosition: "center",
-					}}
-				/>
-			</SwiperSlide>
-			<SwiperSlide className="styled">
-				<div
-					className="tulum-slider-img-bg"
-					style={{
-						backgroundImage: "url(/tulum/1K3A8082.JPG)",
-						backgroundPosition: "center",
-					}}
-				/>
-			</SwiperSlide>
+			{images.map((img) => (
+				<SwiperSlide
+					className="tulum-slider"
+					key={img.id}
+				>
+					<div
+						className="tulum-slider-img-bg"
+						style={{
+							backgroundImage: `url(${img.src})`,
+							backgroundPosition: img.position,
+						}}
+					/>
+				</SwiperSlide>
+			))}
 		</Swiper>
 	);
 }

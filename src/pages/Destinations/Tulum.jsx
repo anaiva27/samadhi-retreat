@@ -179,7 +179,7 @@ const Tulum = () => {
 						</div>
 
 						<div className="destinations-hero-slider">
-							<SliderTulum />
+							<SliderTulum location="Tulum" />
 						</div>
 					</div>
 				</section>

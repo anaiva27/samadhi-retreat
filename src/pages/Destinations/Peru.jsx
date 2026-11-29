@@ -185,7 +185,7 @@ const Peru = () => {
 				</section>
 
 				<div className="padding-wrapper">
-					<section className="tulum-header">
+					<section className="peru-header">
 						<h3>Enjoy our select ceremonies and experiences.</h3>
 						<br />
 						<p className="center-text headline">
@@ -301,7 +301,7 @@ const Peru = () => {
 						</div>
 					</section>
 
-					<section className="tulum-header">
+					<section className="peru-header">
 						<h3>Pachamama welcomes {isMobile && <br />}you home.</h3>
 						<br />
 						<p className="center-text headline">

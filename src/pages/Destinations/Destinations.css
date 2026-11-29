@@ -393,6 +393,16 @@
 		width: 100%;
 		padding: 10em 2em 2em;
 	}
+
+	.peru-header h3,
+	.tulum-header h3 {
+		font-size: max(6vw, 25px);
+		text-align: center;
+	}
+	.guatemala-header h3 {
+		font-size: max(6vw, 27px);
+		text-align: center;
+	}
 	.tulum-host-text,
 	.tulum-host-text-sm {
 		padding: 1rem;

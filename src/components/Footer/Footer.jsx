@@ -90,7 +90,7 @@ const Footer = () => {
 					</Link>
 
 					<Link
-						to="/peru-2026"
+						to="/peru"
 						className="footer-nav-item"
 					>
 						<span>Peru</span>
@@ -98,7 +98,7 @@ const Footer = () => {
 					</Link>
 
 					<Link
-						to="/tulum"
+						to="/guatemala"
 						className="footer-nav-item"
 					>
 						<span>Guatemala</span>
@@ -152,7 +152,7 @@ const Footer = () => {
 					<p className="primary sm">
 						Developed by -{" "}
 						<Link
-							to="https://a27-web-lab.vercel.app/"
+							to="https://www.a27weblab.com/"
 							className="dev-link"
 							target="_blank"
 							rel="noopener noreferrer"

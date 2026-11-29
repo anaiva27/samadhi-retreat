@@ -305,7 +305,8 @@ const Peru = () => {
 						<h3>Pachamama welcomes {isMobile && <br />}you home.</h3>
 						<br />
 						<p className="center-text headline">
-							Held by Mother Earth, {isMobile && <br />}guided by the Andes.
+							Held by Mother Earth, {isMobile && <br />}guided by the
+							Sistarhood.
 						</p>
 						<br />
 					</section>
@@ -340,7 +341,7 @@ const Peru = () => {
 											<br />
 											<StarSm /> July 2nd - Ollantaytambo
 											<br />
-											<StarSm /> July 2nd - Cuzco
+											<StarSm /> July 3rd - Cuzco
 											<br />
 										</p>
 									</div>

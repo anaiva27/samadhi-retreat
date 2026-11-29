@@ -215,22 +215,23 @@ const Peru = () => {
 									</div>
 									<div className="schedule-list-col">
 										<p className="primary sm">
-											<StarSm /> Temazcal ceremony to release and renew your
-											spirit
+											<StarSm /> 7 nights: 5 at Samadhi retreat center, 1 in
+											Ollantaytambo, and 1 in Cusco
 											<br />
-											<StarSm /> Cacao ceremony and ecstatic dance to awaken joy
-											within
+											<StarSm /> 3 daily nourishing organic meals (breakfast
+											only on days outside the retreat center)
 											<br />
-											<StarSm /> Stunning hike along the lagoon
+											<StarSm /> Daily yoga, mobility, meditation, and
+											journaling
 											<br />
-											<StarSm /> Bonfire circle for heartfelt sharing and
-											connection
+											<StarSm /> Shuttle from Cusco airport and to all retreat
+											destinations
 											<br />
-											<StarSm /> Goddess photoshoot to remember you are a queen
+											<StarSm /> Machu Picchu entrance ticket
 											<br />
-											<StarSm /> Mandala creation to express your inner artist
+											<StarSm /> Train ticket to Machu Picchu and back to Cusco
 											<br />
-											<StarSm /> Personalized gift bag to honor your journey
+											<StarSm /> Zoom prep call
 										</p>
 									</div>
 								</div>
@@ -265,23 +266,22 @@ const Peru = () => {
 									</div>
 									<div className="schedule-list-col">
 										<p className="primary sm">
-											<StarSm /> 7 nights: 5 at Samadhi retreat center, 1 in
-											Ollantaytambo, and 1 in Cusco
+											<StarSm /> Temazcal ceremony to release and renew your
+											spirit
 											<br />
-											<StarSm /> 3 daily nourishing organic meals (breakfast
-											only on days outside the retreat center)
+											<StarSm /> Cacao ceremony and ecstatic dance to awaken joy
+											within
 											<br />
-											<StarSm /> Daily yoga, mobility, meditation, and
-											journaling
+											<StarSm /> Stunning hike along the lagoon
 											<br />
-											<StarSm /> Shuttle from Cusco airport and to all retreat
-											destinations
+											<StarSm /> Bonfire circle for heartfelt sharing and
+											connection
 											<br />
-											<StarSm /> Machu Picchu entrance ticket
+											<StarSm /> Goddess photoshoot to remember you are a queen
 											<br />
-											<StarSm /> Train ticket to Machu Picchu and back to Cusco
+											<StarSm /> Mandala creation to express your inner artist
 											<br />
-											<StarSm /> Zoom prep call
+											<StarSm /> Personalized gift bag to honor your journey
 										</p>
 									</div>
 								</div>

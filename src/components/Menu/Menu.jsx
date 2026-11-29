@@ -14,7 +14,7 @@ const Menu = () => {
 	];
 
 	const mobileMenuLinks = [
-		{ path: "/tulum", label: "Guatemala" },
+		{ path: "/guatemala", label: "Guatemala" },
 		{ path: "/peru", label: "Peru" },
 		{ path: "/tulum", label: "Tulum" },
 		{ path: "/testimonials", label: "Testimonials" },
@@ -23,7 +23,7 @@ const Menu = () => {
 	];
 
 	const desktopMenuLinks = [
-		{ path: "/tulum", label: "Guatemala" },
+		{ path: "/guatemala", label: "Guatemala" },
 		{ path: "/peru", label: "Peru" },
 		{ path: "/tulum", label: "Tulum" },
 	];

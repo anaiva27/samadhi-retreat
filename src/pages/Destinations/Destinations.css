@@ -180,6 +180,16 @@
 	text-align: center;
 }
 
+.guatemala-header {
+	width: 100%;
+	padding: 12em 2em 2em;
+	display: flex;
+	justify-content: center;
+	justify-self: center;
+	flex-direction: column;
+	text-align: center;
+}
+
 .header-space {
 	margin-top: 8em;
 }
@@ -377,6 +387,11 @@
 	.tulum-header {
 		width: 100%;
 		padding: 0 0 20px;
+	}
+
+	.guatemala-header {
+		width: 100%;
+		padding: 10em 2em 2em;
 	}
 	.tulum-host-text,
 	.tulum-host-text-sm {

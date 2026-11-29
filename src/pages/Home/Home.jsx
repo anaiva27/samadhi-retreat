@@ -312,7 +312,7 @@ const Home = () => {
 								>
 									<Link
 										className="hero-btn-link"
-										to="/tulum"
+										to="/guatemala"
 									>
 										Guatemala
 									</Link>
@@ -348,7 +348,7 @@ const Home = () => {
 								>
 									<Link
 										className="hero-btn-link"
-										to="/tulum"
+										to="/guatemala"
 									>
 										Lake Atitlan - Guatemala
 									</Link>

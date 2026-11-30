@@ -92,7 +92,7 @@ const Peru = () => {
 											className="primary-button"
 											onClick={() =>
 												window.open(
-													"https://buy.stripe.com/aFaaEW41a07s69abZQ2wU17",
+													"https://buy.stripe.com/7sY5kCeFO7zUfJK5Bs2wU0X",
 													"_blank",
 													"noopener,noreferrer",
 												)
@@ -156,7 +156,7 @@ const Peru = () => {
 											className="primary-button"
 											onClick={() =>
 												window.open(
-													"https://buy.stripe.com/aFaaEW41a07s69abZQ2wU17",
+													"https://buy.stripe.com/7sY5kCeFO7zUfJK5Bs2wU0X",
 													"_blank",
 													"noopener,noreferrer",
 												)
@@ -401,7 +401,7 @@ const Peru = () => {
 							className="primary-button"
 							onClick={() =>
 								window.open(
-									"https://buy.stripe.com/aFaaEW41a07s69abZQ2wU17",
+									"https://buy.stripe.com/7sY5kCeFO7zUfJK5Bs2wU0X",
 									"_blank",
 									"noopener,noreferrer",
 								)
@@ -512,7 +512,7 @@ const Peru = () => {
 								className="primary-button"
 								onClick={() =>
 									window.open(
-										"https://buy.stripe.com/aFaaEW41a07s69abZQ2wU17",
+										"https://buy.stripe.com/7sY5kCeFO7zUfJK5Bs2wU0X",
 										"_blank",
 										"noopener,noreferrer",
 									)

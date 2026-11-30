@@ -557,7 +557,7 @@ const Home = () => {
 					<div className="home-host-content">
 						<div className="video-frame">
 							<iframe
-								src="https://www.youtube.com/embed/y-_pgybgKPo?si=UlVtE6g0kjZ0VM2H"
+								src="https://www.youtube.com/embed/ni6JyClxZZE"
 								title="YouTube video player"
 								frameBorder="0"
 								allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"

@@ -187,7 +187,7 @@
 
 .peru-header {
 	width: 100%;
-
+	padding: 2em 0;
 	display: flex;
 	justify-content: center;
 	justify-self: center;
@@ -414,6 +414,11 @@
 		width: 100%;
 		padding: 10em 2em 2em;
 		text-align: center;
+	}
+
+	.peru-header {
+		width: 100%;
+		padding: 2em 0 1rem;
 	}
 
 	.peru-header h3,

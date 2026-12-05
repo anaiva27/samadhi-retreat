@@ -36,7 +36,7 @@ const Project = () => {
 							key={work.id}
 							className="home-work-item"
 						>
-							<p className="primary sm">04 - 2025</p>
+							<p className="primary sm">{work.date}</p>
 							<h3>{work.title}</h3>
 							{work.quote && <p className="primary sm">{work.quote}</p>}
 
